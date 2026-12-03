@@ -1,12 +1,12 @@
 {
   "gardener": {
-    "lastRun": "2026-12-02"
+    "lastRun": "2026-12-03"
   },
   "brief": {
     "lastIssue": "W48",
     "date": "2026-11-29"
   },
-  "updated": "2026-12-02T02:13:36.000Z",
+  "updated": "2026-12-03T14:11:42.609Z",
   "nodes": 61,
   "links": 306
 }
